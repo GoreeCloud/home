@@ -1,0 +1,12 @@
+build/
+node_modules/
+__pycache__/
+.env
+*.env
+*.key
+*.pem
+*.p12
+*.jks
+*.keystore
+*.sqlite
+*.log
