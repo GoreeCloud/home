@@ -12,6 +12,13 @@
 7. A command counts as done only when the device confirms it.
 8. Cryptography comes from established libraries. This project never writes its own.
 
+9. The device login is sealed to the hub's own machine and left out of backups.
+10. The relay passes encrypted traffic on unopened. Only the hub holds the key.
+11. Every phone has its own key, and removing it shuts that phone out at once.
+
+## What KLAP cannot protect
+A plug that uses KLAP gives a login proof to any device on the same network that asks, and a password can be guessed from it. Use a random TP-Link password of 20 or more characters that is used nowhere else. TPAP does not have this weakness and is planned.
+
 ## Who can do what
 
 | Role | May |
@@ -34,6 +41,6 @@ Use [private vulnerability reporting](https://github.com/GoreeCloud/home/securit
 | Document control | Value |
 | --- | --- |
 | Status | Planning |
-| Internal document revision | rev.1 |
+| Internal document revision | rev.2 |
 | External document version | 1.0.0 |
-| Last edited | 2026-12-25T19:57:14+00:00 |
+| Last edited | 2026-12-25T21:01:53+00:00 |

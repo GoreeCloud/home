@@ -24,18 +24,20 @@ Each of them is optional for someone who runs a copy, except the shared design.
 | Kasa and Tapo over TPAP | Planned, step 6, or sooner if needed |
 | Matter, MQTT and Zigbee | Planned, step 7 |
 
-## Outside code that is being looked at
+## Outside code
 
-| Source | License | What it covers | Decision |
-| --- | --- | --- | --- |
-| [cB-Sigma/tplink](https://pkg.go.dev/github.com/cB-Sigma/tplink), Go | Apache-2.0 | Open protocol, KLAP 1 and 2, TPAP | First candidate. Its author lists checks against real devices as not done. Needs a full audit |
-| [tapo](https://docs.rs/crate/tapo/latest), Rust | MIT | KLAP and TPAP for Tapo devices | Second reference |
-| [python-kasa](https://github.com/python-kasa/python-kasa), Python | GPL-3.0-or-later | The most proven. TPAP waits in [pull request 1592](https://github.com/python-kasa/python-kasa/pull/1592) | Compare behavior only. No code may be copied |
-| [rs-matter](https://docs.rs/crate/rs-matter/0.3.0), Rust | Apache-2.0 | Matter | Look at it again in step 7 |
+No outside code is imported. Home gets its own KLAP client, with OpenSSL for the cryptography.
+
+| Source | License | Use |
+| --- | --- | --- |
+| [cB-Sigma/tplink](https://github.com/cB-Sigma/tplink), Go | Apache-2.0 | Audited at 0.4.0. Not a part of Home. A test partner for the KLAP client |
+| [tapo](https://github.com/mihai-dinculescu/tapo), Rust | MIT | First reference for TPAP in step 6 |
+| [python-kasa](https://github.com/python-kasa/python-kasa), Python | GPL-3.0-or-later | Behavior is compared. No code may be copied |
+| [rs-matter](https://docs.rs/crate/rs-matter/0.3.0), Rust | Apache-2.0 | Looked at again in step 7 |
 
 | Document control | Value |
 | --- | --- |
 | Status | Planning |
-| Internal document revision | rev.1 |
+| Internal document revision | rev.2 |
 | External document version | 1.0.0 |
-| Last edited | 2026-12-25T19:57:14+00:00 |
+| Last edited | 2026-12-25T21:01:53+00:00 |
