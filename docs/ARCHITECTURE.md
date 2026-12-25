@@ -41,6 +41,14 @@ Wanted and reported state are separate, so an app never shows "on" before the pl
 | Open protocol, port 9999 | Off unless allowed |
 | TPAP | Built before it is needed |
 
+The KLAP client follows five rules:
+
+1. Only the owner's account and version 2. No blank login and no older one.
+2. The plug proves itself first. The hub answers only then.
+3. An answer with a wrong signature, length or number is thrown away, and the state becomes unknown.
+4. No redirects. Every answer has a size and a time limit.
+5. A switch command that got no clear answer is followed by a question for the real state, not by a guess.
+
 An HS103 can switch, control its light, and report how long it has been on and its signal. It cannot measure electricity, so Home never shows a made-up number.
 
 TP-Link moved some devices from KLAP to TPAP by a firmware update in November 2026, and other smart home software lost control of them. That is why TPAP and Firmware Guard are part of the plan from the start.
@@ -48,6 +56,6 @@ TP-Link moved some devices from KLAP to TPAP by a firmware update in November 20
 | Document control | Value |
 | --- | --- |
 | Status | Planning |
-| Internal document revision | rev.1 |
+| Internal document revision | rev.2 |
 | External document version | 1.0.0 |
-| Last edited | 2026-12-25T19:57:14+00:00 |
+| Last edited | 2026-12-25T21:01:53+00:00 |
